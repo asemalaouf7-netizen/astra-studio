@@ -5,6 +5,14 @@ Created by **Asem Alaouf | عاصم العوف**
 
 Astra Studio is an independent launcher designed for a personal, uncluttered desktop. The current version is a **preview**, not a production or Play Store release.
 
+## See Astra Studio in action
+
+[<img src="docs/media/launch-preview.jpg" width="300" alt="Astra Studio launch demo with real device screenshots">](https://github.com/asemalaouf7-netizen/astra-studio/releases/download/v0.6.1/Astra-Studio-Launch.mp4)
+
+[Watch or download the 22-second launch video](https://github.com/asemalaouf7-netizen/astra-studio/releases/download/v0.6.1/Astra-Studio-Launch.mp4) · recorded on a real Android device running the 0.6 preview, with private widget details obscured.
+
+If you find Astra Studio useful, consider starring the repository and sharing feedback.
+
 ## Make your home your own
 
 - Arrange app shortcuts manually, move them across desktop pages, and organize them into folders.
